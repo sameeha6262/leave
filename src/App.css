@@ -1,0 +1,85 @@
+body {
+  margin: 0;
+  font-family: Arial;
+}
+
+/* MAIN LAYOUT */
+.dashboard {
+  display: flex;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #4c1d95, #9333ea);
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 200px;
+  background: rgba(0,0,0,0.3);
+  color: white;
+  padding: 20px;
+}
+
+/* MAIN */
+.main {
+  flex: 1;
+  padding: 20px;
+  color: white;
+}
+
+/* CARDS */
+.cards {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.card {
+  background: rgba(255,255,255,0.2);
+  padding: 10px;
+  border-radius: 10px;
+  flex: 1;
+  text-align: center;
+}
+
+.green { background: #22c55e; }
+.red { background: #ef4444; }
+.yellow { background: #facc15; color: black; }
+
+/* FORM */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input, select {
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+}
+
+button {
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  background: #0f172a;
+  color: white;
+  cursor: pointer;
+}
+
+/* LEAVE CARD */
+.leaveCard {
+  background: rgba(255,255,255,0.15);
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+}
+
+.status {
+  padding: 5px 10px;
+  border-radius: 20px;
+}
+
+.Approved { background: #22c55e; }
+.Rejected { background: #ef4444; }
+.Pending { background: #facc15; color: black; }
